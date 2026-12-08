@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>Linear Algebra Maps</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="course.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">⋮⋮</span><div><h1>Linear Algebra Maps</h1><p>Interactive course atlas</p></div></div>
+    <div id="save-status" role="status">Saved on this device</div>
+  </header>
+  <div class="shell">
+    <nav id="maps" aria-label="Concept maps"></nav>
+    <main>
+      <div class="toolbar">
+        <div><h2 id="map-title"></h2><p id="map-meta"></p></div>
+        <div class="actions">
+          <button id="add-node" class="primary">＋ Concept</button>
+          <button id="add-edge">＋ Connection</button>
+        </div>
+      </div>
+      <div class="board">
+        <section id="canvas" aria-label="Interactive concept graph">
+          <svg id="graph" role="group" aria-label="Concepts and connections">
+            <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#62758d"></path></marker></defs>
+            <g id="viewport"><g id="wires"></g><g id="labels"></g><g id="nodes"></g></g>
+          </svg>
+          <div class="zoom" aria-label="Graph view controls">
+            <button id="zoom-out" aria-label="Zoom out">−</button>
+            <output id="zoom-level"></output>
+            <button id="zoom-in" aria-label="Zoom in">＋</button>
+            <button id="fit">Fit</button>
+          </div>
+        </section>
+        <aside id="inspector" aria-label="Map inspector"></aside>
+      </div>
+      <footer>Drag the background to pan · Drag a concept to move it · Scroll to zoom</footer>
+    </main>
+  </div>
+  <dialog id="editor">
+    <form id="form">
+      <h2 id="editor-title"></h2>
+      <div id="fields"></div>
+      <div class="dialog-actions"><button type="button" id="cancel">Cancel</button><button class="primary" type="submit">Save</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
